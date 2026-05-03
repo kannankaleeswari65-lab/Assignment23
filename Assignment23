@@ -1,0 +1,91 @@
+1.import org.openqa.selenium.By;
+  import org.openqa.selenium.WebDriver;
+  import org.openqa.selenium.WebElement;
+  import org.openqa.selenium.chrome.ChromeDriver;
+
+public class Program1 {
+    public static void main(String[] args) throws InterruptedException {
+
+    WebDriver driver = new ChromeDriver();
+
+    driver.get("https://www.tutorialspoint.com/selenium/practice/buttons.php");
+
+    driver.manage().window().maximize();
+
+    Thread.sleep(2000);
+
+     WebElement clickMeBtn = driver.findElement(By.xpath("//button[text()='Click Me']"));
+        clickMeBtn.click();
+
+     Thread.sleep(2000);
+
+     WebElement message = driver.findElement(By.id("dynamicClickMessage"));
+     String output = message.getText();
+
+     System.out.println("Output: " + output);
+
+     driver.quit();
+    }
+}
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class Program1 {
+    public static void main(String[] args) throws InterruptedException {
+
+        // Launch Chrome Browser
+        WebDriver driver = new ChromeDriver();
+
+        // Open the URL
+        driver.get("https://www.tutorialspoint.com/selenium/practice/buttons.php");
+
+        // Maximize window
+        driver.manage().window().maximize();
+
+        // Wait for page load
+        Thread.sleep(2000);
+
+        // Click "Click Me" button using XPath
+        WebElement clickMeBtn = driver.findElement(By.xpath("//button[text()='Click Me']"));
+        clickMeBtn.click();
+
+        // Wait for text to appear
+        Thread.sleep(2000);
+
+        // Capture the output text
+        WebElement message = driver.findElement(By.id("dynamicClickMessage"));
+        String output = message.getText();
+
+        // Print the output
+        System.out.println("Output: " + output);
+
+        // Close browser
+        driver.quit();
+    }
+}
+2.import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class Program2 {
+    public static void main(String[] args) throws InterruptedException {
+
+    WebDriver driver = new ChromeDriver();
+
+    driver.get("https://www.tutorialspoint.com/selenium/practice/buttons.php");
+
+    driver.manage().window().maximize();
+
+     Thread.sleep(2000);
+
+    WebElement rightClickBtn = driver.findElement(By.xpath("//button[text()='Right Click Me']"));
+    String label = rightClickBtn.getText();
+
+    System.out.println("Button Label: " + label);
+
+           driver.quit();
+    }
+}
